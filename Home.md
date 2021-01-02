@@ -9,9 +9,9 @@ Install this via one of package managers:
 ## Usage
 Include it in your project with SASS or CSS:
 * Import [SASS](https://sass-lang.com) file from [`scss/facolors.scss`](https://github.com/hermajan/facolors/blob/master/scss/facolors.scss) to your project like this:
-```sass
-@import "vendor/hermajan/facolors/scss/facolors" // installation via Composer
-@import "node_modules/@hermajan/facolors/scss/facolors" // installation via npm
+```scss
+@import "vendor/hermajan/facolors/scss/facolors"; // installation via Composer
+@import "node_modules/@hermajan/facolors/scss/facolors"; // installation via npm
 ```
 * Load CSS file from [`css/facolors.css`](https://github.com/hermajan/facolors/blob/master/css/facolors.css) in your page via HTML tag like this:
 ```html
