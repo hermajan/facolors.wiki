@@ -1,19 +1,22 @@
 # Facolors
-Facolors has colors for [Font Awesome](https://fontawesome.com/) icons. It is available on [GitHub](https://github.com/hermajan/facolors).
+Facolors has colors for <a href="http://fontawesome.com/"><i class="fab fa-font-awesome" aria-hidden="true"></i> Font Awesome</a> icons. It is available on <a href="https://github.com/hermajan/facolors" title="View Facolors on GitHub."><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>.
 	
 ## Installation
 Install this via one of package managers:
-
 * [Composer](https://getcomposer.org) - `composer require hermajan/facolors`
-* [npm](https://www.npmjs.com) - `npm i @hermajan/facolors`
-* [Yarn](https://yarnpkg.com) - `yarn add @hermajan/facolors`
+* [npm](https://www.npmjs.com) - `npm install @hermajan/facolors`
 
 ## Usage
-* Import [SASS](https://sass-lang.com) file from `scss/facolors.scss` to your project like this:
+Include it in your project with SASS or CSS:
+* Import [SASS](https://sass-lang.com) file from [`scss/facolors.scss`](https://github.com/hermajan/facolors/blob/master/scss/facolors.scss) to your project like this:
 ```sass
-@import "scss/facolors"
+@import "vendor/hermajan/facolors/scss/facolors" // installation via Composer
+@import "node_modules/@hermajan/facolors/scss/facolors" // installation via npm
 ```
-* Load CSS file from `css/facolors.css` in your page via HTML tag like this:
+* Load CSS file from [`css/facolors.css`](https://github.com/hermajan/facolors/blob/master/css/facolors.css) in your page via HTML tag like this:
 ```html
-<link rel="stylesheet" href="css/facolors.css">
+<link rel="stylesheet" href="vendor/hermajan/facolors/css/facolors.css"> <!--  installation via Composer -->
+<link rel="stylesheet" href="node_modules/@hermajan/facolors/css/facolors.css"> <!--  installation via npm -->
 ```
+
+Then selected Font Awesome icons will be colored. List of icons with colors is in this project [sass files](https://github.com/hermajan/facolors/tree/master/scss). Rendered examples is [here](https://hermajan.net/facolors/#examples).
