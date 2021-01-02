@@ -1,5 +1,5 @@
 # Facolors
-Facolors has colors for <a href="http://fontawesome.com/"><i class="fab fa-font-awesome" aria-hidden="true"></i> Font Awesome</a> icons. It is available on <a href="https://github.com/hermajan/facolors" title="View Facolors on GitHub."><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>.
+Facolors has colors for <a href="http://fontawesome.com/"><i class="fab fa-font-awesome" aria-hidden="true"></i> Font Awesome</a> icons. It is available on <a href="https://github.com/hermajan/facolors" title="View Facolors on GitHub."><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>. It works for Font Awesome icons [4.7](https://fontawesome.com/v4.7.0/icons/) and [5](https://fontawesome.com/icons).
 	
 ## Installation
 Install this via one of package managers:
