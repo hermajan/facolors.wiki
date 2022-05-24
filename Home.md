@@ -24,4 +24,4 @@ Include it in your project with SASS or CSS:
 <link rel="stylesheet" href="node_modules/@hermajan/facolors/css/facolors.css"> <!--  installation via npm -->
 ```
 
-Then selected icons will be colored. List of icons with colors is in this project [sass files](https://github.com/hermajan/facolors/tree/master/scss). Rendered examples is on [website](https://hermajan.net/facolors/#examples).
+Then selected icons will be colored. List of icons with colors is in this project [sass files](https://github.com/hermajan/facolors/tree/master/scss). Rendered examples are on [website](https://hermajan.net/facolors/#examples).
