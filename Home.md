@@ -1,6 +1,4 @@
 <p id="wiki-perex">Colors for <a href="https://icons.getbootstrap.com/"><i class="fab fa-bootstrap" aria-hidden="true"></i> Bootstrap</a> and <a href="http://fontawesome.com/"><i class="fab fa-font-awesome" aria-hidden="true"></i> Font Awesome</a> icons.</p>
-
-It is available on <a href="https://github.com/hermajan/facolors" title="View Facolors on GitHub."><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>.
 	
 ## Installation
 Install your desired icon pack:
