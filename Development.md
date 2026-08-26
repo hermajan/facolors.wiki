@@ -1,3 +1,6 @@
+<i id="wiki-icon">🧫</i>
+<p id="wiki-perex">How to develop this project.</p>
+
 There are steps for development and adding stuff to this project:
 
 1. Clone the [repository](https://github.com/hermajan/facolors)
