@@ -1,18 +1,6 @@
-<i id="wiki-icon">🏠</i>
-<p id="wiki-perex">Colors for <a href="https://icons.getbootstrap.com/"><i class="fab fa-bootstrap" aria-hidden="true"></i> Bootstrap</a> and <a href="http://fontawesome.com/"><i class="fab fa-font-awesome" aria-hidden="true"></i> Font Awesome</a> icons.</p>
-	
-## 📥 Installation
-Install your desired icon pack:
-* Bootstrap icons - see [Install](https://icons.getbootstrap.com/#install)
-* Font Awesome
-  - you need to have Font Awesome icons in version [4.7](https://fontawesome.com/v4.7.0/icons/) or [5](https://fontawesome.com/icons)
-  - for version 5 see [Installing Font Awesome](https://fontawesome.com/how-to-use/on-the-web/setup/using-package-managers#installing-free)
+<i id="wiki-icon">🕹️</i>
+<p id="wiki-perex">How to use package.</p>
 
-Install this project via one of package managers:
-* [Composer](https://getcomposer.org) - `composer require hermajan/facolors`
-* [npm](https://www.npmjs.com) - `npm install @hermajan/facolors`
-
-## 🕹️ Usage
 Include it in your project with SASS or CSS:
 * Import [SASS](https://sass-lang.com) file from [`scss/facolors.scss`](https://github.com/hermajan/facolors/blob/master/scss/facolors.scss) to your project like this:
 ```scss
